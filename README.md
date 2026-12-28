@@ -72,6 +72,12 @@ GitHub Actions builds, signs/notarizes macOS, builds Windows, then attaches the 
 **IEC-104 client:** add points → Connect → GI / commands → live log.  
 **IEC-104 server:** add points → Start server → monitor activity.
 
+### Community video tutorial
+
+[Free Modbus TCP Tester | Ranaliz iOT Tester v2.0.5 + Modbus Slave Test](https://www.youtube.com/watch?v=gNTwciUpJSA) by [Kojim Gao](https://www.youtube.com/@kojimgao): FC03 holding registers, FC01 coils, float32 decoding, and troubleshooting function code errors.
+
+*Independent community content, not affiliated with Ranaliz.*
+
 ## Building
 
 PyInstaller must run on the **target OS** (no cross-compile).
